@@ -1,0 +1,9 @@
+ screening at rmax (1s,2s,2p) :  1.000000  1.000000  1.000000
+ Z_ion(rmax), Z_neu(rmax)    :  1.000000  0.000000
+ ki, ks, ke (a.u.) :   6.4075   6.0621   1.6491
+ ejected phases th_l (l=0..5)     :   0.5677  -1.5497  -0.3503  -0.7305  -0.9084  -1.0344
+ incident delta_l (l=0..5)        :  -0.4771   1.4763   0.8153   0.4565   0.2613   0.1532
+ plane-wave check |delta_0|,|delta_lproj| :  8.43E-07  5.80E-07
+ momentum transfer K =  0.7382 a.u. , direction    59.14 deg
+ norm of 2p :  0.999991
+ output : ne500_ee37_pci1.dat
