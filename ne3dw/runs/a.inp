@@ -1,0 +1,1 @@
+&inp es_fix=500.d0, ee=74.d0, ths=6.d0, lproj=45, lej=16, lpd=30, rbox=20.d0, lg=24, nang=37, ath0=0.d0, ath1=360.d0, outfile='true3dw_500_ee74_ts6.dat' /
