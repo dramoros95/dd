@@ -1,2 +1,6 @@
 ne3dw/ne2p_3dw
 ne3dw/*.o
+ne3dw/ne2p_3dw_true
+ne3dw/tests/*.dat
+ne3dw/tests/*.log
+ne3dw/tests/*.inp
