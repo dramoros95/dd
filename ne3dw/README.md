@@ -1,8 +1,14 @@
-# Ne 2p (e,2e) — three-body distorted wave (3DW) code
+# Ne 2p (e,2e) — DWBA code with a PCI factor (first step towards 3DW)
 
 `ne2p_3dw.f90` (+ `coulfg.f`, the Coulomb-function routine taken from Ne2p-37-DW.for). Atomic units.
 
 ## Model
+**Name.** This is the distorted-wave Born approximation (DWBA: all three continuum electrons are distorted waves)
+with the electron–electron repulsion (PCI) applied only as a factor on |T|² (Gamow or Ward–Macek). It is NOT the full
+3DW of Madison et al., where the Coulomb factor C_ee(r12) is inside the T-matrix integral (6D). With `ipci=0` it is
+the plain DWBA; with `ipci=2` it is what Madison calls the 3DW in the Ward–Macek approximation. Below, "3DW" in the
+file names and figures means this DWBA+PCI-factor model.
+
 T = ⟨χs⁻(r1) χe⁻(r2) | 1/r12 − u2(r1) | φ2p(r2) χi⁺(r1)⟩, PCI factor on |T|².
 - Incident and scattered electrons: distorted waves in the static potential of neutral Ne (`iproj=1`), or plane
   waves (`iproj=0`).
