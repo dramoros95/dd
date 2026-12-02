@@ -1,0 +1,9 @@
+ screening at rmax (1s,2s,2p) :  1.000000  1.000000  1.000000
+ Z_ion(rmax), Z_neu(rmax)    :  1.000000  0.000000
+ ki, ks, ke (a.u.) :   3.3204   2.9500   0.8573
+ ejected phases th_l (l=0..5)     :   0.8011  -1.6690  -1.0508  -1.4812  -1.7691  -1.9986
+ incident delta_l (l=0..5)        :   0.3455  -1.3728   0.5390   0.1757   0.0657   0.0264
+ plane-wave check |delta_0|,|delta_lproj| :  3.14E-08  1.91E-08
+ momentum transfer K =  0.8971 a.u. , direction    58.33 deg
+ norm of 2p :  0.999991
+ output : ne150_ee10_ts15_pci1.dat
