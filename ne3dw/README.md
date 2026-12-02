@@ -57,3 +57,23 @@ ejected waves.
 ## Not yet included
 Exchange (direct amplitude only), exchange-distortion and polarization potentials, exact (6D) PCI.
 Not yet compared with experiment.
+
+# True 3DW (`ne2p_3dw_true.f90`)
+Exact Coulomb factor C(r12) inside the T-matrix (Madison 3DW; thesis Eq. 8):
+T3DW = T_DWBA + ∫∫ X(r1) [C*(r12) − 1] (1/r12 − u2(r1)) Y(r2), computed for r1 < rbox (smooth taper to rbox),
+with [C* − 1] = (C0 − 1) + [C*(r12) − C0] (exact multipole part + bounded 6D quadrature).
+1F1(iγ,1,−iξ) from Kummer's ODE (RK4), checked against the series to 1e-8.
+Compile: `gfortran -O3 -march=native -fopenmp -ffree-line-length-none ne2p_3dw_true.f90 coulfg.f -std=legacy -o ne2p_3dw_true`.
+Extra input: `i3dw=1, rbox=20, lg=24, lpd=30, n2t=20, n2p=40, ng2=6, dr1=0.25, ftap=0.5`. About 30 s per angle on 4 cores.
+Output columns: θe, TDCS 3DW, DWBA (no PCI), DWBA×Gamow, PW projectile + DW ejected + exact PCI, |C0|².
+
+Checks: (icheck=3, C→1) box route reproduces T_DWBA to 0.1–0.3 %; grids (r2, r1, lg) < 0.1 %; rbox 20→30 0.5 %;
+taper 0.3–0.7 ≤ 1 %.
+
+Results vs digitized data (`elmir_ne/ne_true3dw_vs_exp.png`):
+| case | 3DW binary / recoil | model/exp binary, recoil |
+|---|---|---|
+| Es=500, Ee=74, θs=6° | 0.198 at 50° / 0.072 at 230° | 0.53, 0.38 |
+| E0=150, Ee=10, θs=15° | 0.20 / 0.15 | 0.07, 0.07 (data probably not θs=15°) |
+| E0=150, Ee=10, θs=5° | 0.87 at 70° / 1.29 at 210° | 0.30, 0.57 |
+Exchange not included yet.
